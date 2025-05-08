@@ -1,0 +1,19 @@
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+/home/deepak/.rvm/rubies/ruby-3.4.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-jrnqdn sitelibdir\=./.gem.20250508-13478-jrnqdn clean
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-jrnqdn sitelibdir\=./.gem.20250508-13478-jrnqdn
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-jrnqdn sitelibdir\=./.gem.20250508-13478-jrnqdn install
+/usr/bin/install -m 0755 debug.so ./.gem.20250508-13478-jrnqdn/debug
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-jrnqdn sitelibdir\=./.gem.20250508-13478-jrnqdn clean

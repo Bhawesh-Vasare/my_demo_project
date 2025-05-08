@@ -1,0 +1,18 @@
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/home/deepak/.rvm/rubies/ruby-3.4.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-l2zoen sitelibdir\=./.gem.20250508-13478-l2zoen clean
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-l2zoen sitelibdir\=./.gem.20250508-13478-l2zoen
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-l2zoen sitelibdir\=./.gem.20250508-13478-l2zoen install
+/usr/bin/install -m 0755 cruby.so ./.gem.20250508-13478-l2zoen/skiptrace/internal
+
+current directory: /home/deepak/test/blog_app/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20250508-13478-l2zoen sitelibdir\=./.gem.20250508-13478-l2zoen clean
